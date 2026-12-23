@@ -1,0 +1,55 @@
+.github/assets/banner-hero-dark.svg
+  s_2441a4377d6c0b::t_f774786f94e943 1
+.github/assets/banner-hero-light.svg
+  s_2441a4377d6c0b::t_e620b04ecb6a98 1
+.github/assets/diagram-delivery-dark.svg
+  s_2441a4377d6c0b::t_fcc228d69a85c4 1
+.github/assets/diagram-delivery-light.svg
+  s_2441a4377d6c0b::t_b2e9cb1d5560e0 1
+.github/assets/section-configuration-dark.svg
+  s_2441a4377d6c0b::t_514d2f6fb4414b 1
+.github/assets/section-configuration-light.svg
+  s_2441a4377d6c0b::t_70ec3570f0794e 1
+.github/assets/section-delivery-dark.svg
+  s_2441a4377d6c0b::t_1c7027ce453f9f 1
+.github/assets/section-delivery-light.svg
+  s_2441a4377d6c0b::t_8d81ae6ea2cf07 1
+.github/assets/section-development-dark.svg
+  s_2441a4377d6c0b::t_30ebdf6b644414 1
+.github/assets/section-development-light.svg
+  s_2441a4377d6c0b::t_192de87e30909c 1
+.github/assets/section-how-it-works-dark.svg
+  s_2441a4377d6c0b::t_04271f9f99fb91 1
+.github/assets/section-how-it-works-light.svg
+  s_2441a4377d6c0b::t_da0815b89bde40 1
+.github/assets/section-license-dark.svg
+  s_2441a4377d6c0b::t_6b4e6c13d2b001 1
+.github/assets/section-license-light.svg
+  s_2441a4377d6c0b::t_dbefc2d3b5fa7c 1
+.github/assets/section-quick-start-dark.svg
+  s_2441a4377d6c0b::t_39b94025370a35 1
+.github/assets/section-quick-start-light.svg
+  s_2441a4377d6c0b::t_691fd1c755eb68 1
+.github/assets/section-topics-dark.svg
+  s_2441a4377d6c0b::t_0079e25e7abf04 1
+.github/assets/section-topics-light.svg
+  s_2441a4377d6c0b::t_f7970e51d9ef83 1
+README.md
+  s_2441a4377d6c0b::t_3bbd9c8a475a8a 1-4,7-13,16,18,20-25,27-31,33,36-44,46-48,50-53,55,57-60,62,64-82,84,87-89,91-92,94,96-99,101,103,105-110,112-137,139-169,171,173-177,179,181-184,186,188,190-196,198,200,202-205,207,209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "db61e578d51ef2ab1a4adfcea523a6d8f97bf239",
+  "prompts": {},
+  "sessions": {
+    "s_2441a4377d6c0b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4384f2ab-7f98-4d58-9770-d997de0f0cc5",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "gtkatakura <gt.katakura@gmail.com>"
+    }
+  }
+}
